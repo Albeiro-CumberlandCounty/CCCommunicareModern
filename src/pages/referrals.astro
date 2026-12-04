@@ -15,12 +15,43 @@ import ContactUtilityPanel from '../components/ContactUtilityPanel.astro';
       </div>
     </div>
   </section>
-  <section class="section section--surface" id="start-referral">
-    <div class="container prose">
-      <h2>Start a secure referral</h2>
-      <div class="notice">
-        The approved referral form will be rebuilt in Cumberland County Laserfiche Forms. The secure form will be embedded or linked here after the updated form and workflow are approved.
+  <section class="section section--surface referral-section" id="start-referral" aria-labelledby="referral-form-heading">
+    <div class="container referral-section__container">
+      <div class="referral-section__heading">
+        <p class="eyebrow">Online referral</p>
+        <h2 id="referral-form-heading">Start a secure referral</h2>
+        <p>The referral form is hosted in Cumberland County's Laserfiche Forms environment. The form and its submission workflow are still being finalized and tested.</p>
       </div>
+
+      <div class="referral-section__access">
+        <div>
+          <h3>Having trouble viewing the form?</h3>
+          <p>You can open the referral form directly in a separate browser tab. If you need assistance, contact CommuniCare using the telephone or email information above.</p>
+        </div>
+        <a
+          class="button button--primary"
+          href="https://pub.co.cumberland.nc.us/Forms/Communicare_Referral"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Open secure referral form (new tab)
+        </a>
+      </div>
+
+      <div class="referral-section__embed">
+        <iframe
+          title="CommuniCare referral form hosted by Cumberland County Laserfiche"
+          src="https://pub.co.cumberland.nc.us/Forms/Communicare_Referral"
+          width="1000"
+          height="1200"
+          loading="lazy"
+          referrerpolicy="no-referrer"
+        ></iframe>
+      </div>
+      <p class="referral-section__footnote">
+        If the embedded form does not appear or cannot be completed on your device,
+        <a href="https://pub.co.cumberland.nc.us/Forms/Communicare_Referral" target="_blank" rel="noopener noreferrer">open the form directly in Laserfiche (new tab)</a>.
+      </p>
     </div>
   </section>
   <section class="section institutional-referral-help"><div class="container"><ContactUtilityPanel compact /></div></section>

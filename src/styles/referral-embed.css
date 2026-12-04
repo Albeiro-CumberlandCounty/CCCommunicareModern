@@ -58,7 +58,8 @@
 .referral-section__embed iframe {
   display: block;
   width: 100%;
-  height: 75rem;
+  /* Initial viewport for the current 7-step form; longer steps can scroll inside Laserfiche. */
+  height: 57rem;
   max-width: 100%;
   border: 0;
   background: #fff;
@@ -78,6 +79,6 @@
     width: 100%;
   }
   .referral-section__embed iframe {
-    height: 68rem;
+    height: 57rem;
   }
 }

@@ -1,0 +1,83 @@
+/* CommuniCare referral page: website shell around County-hosted Laserfiche.
+   These selectors cannot style the contents of the cross-origin iframe.
+   Apply approved form-specific styling inside Laserfiche's Themes / Styles / CSS.
+*/
+.referral-section {
+  background: #f3f8f9;
+}
+.referral-section__container {
+  width: min(calc(100% - 2rem), 68rem);
+}
+.referral-section__heading {
+  max-width: 48rem;
+  margin: 0 0 1.5rem;
+}
+.referral-section__heading h2 {
+  margin-block: 0 0.75rem;
+}
+.referral-section__heading p:last-child {
+  margin-bottom: 0;
+}
+.referral-section__access {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.25rem;
+  padding: clamp(1.25rem, 2.5vw, 2rem);
+  margin-bottom: 1.25rem;
+  background: #fff;
+  border: 1px solid #cbdde2;
+  border-left: 0.3rem solid #0b6a38;
+  border-radius: 0.75rem;
+}
+.referral-section__access > div {
+  min-width: 0;
+  flex: 1 1 22rem;
+}
+.referral-section__access h3 {
+  margin-block: 0 0.5rem;
+  font-size: 1.25rem;
+  color: #075681;
+}
+.referral-section__access p {
+  margin: 0;
+}
+.referral-section__access > .button {
+  flex: 0 1 auto;
+  text-align: center;
+}
+.referral-section__embed {
+  width: min(100%, 62.5rem);
+  margin-inline: auto;
+  background: #fff;
+  border: 1px solid #cbdde2;
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+.referral-section__embed iframe {
+  display: block;
+  width: 100%;
+  height: 75rem;
+  max-width: 100%;
+  border: 0;
+  background: #fff;
+}
+.referral-section__footnote {
+  width: min(100%, 62.5rem);
+  margin: 1rem auto 0;
+  color: #374c57;
+  font-size: 0.94rem;
+  line-height: 1.5;
+}
+@media (max-width: 38rem) {
+  .referral-section__access {
+    padding: 1rem;
+  }
+  .referral-section__access > .button {
+    width: 100%;
+  }
+  .referral-section__embed iframe {
+    height: 68rem;
+  }
+}
